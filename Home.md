@@ -15,6 +15,19 @@ Welcome to the emacsconf2015 wiki!
 
 Sacha suggests Google Hangouts + IRC. Any other ideas?
 
-I would look for a combination of live and asynchronous technology -- for me, I will "come" on neither a weekend nor in a timezone too removed from my own. So, as well as IRC, I would have a mailing list. As well as Google Hangouts, I would take video or blog post tutorials. And, as well as "hack-a-thon" sessions I would have advertised git repos to which people can contribute to aimed at achieving something specific.
+## Jason suggest looking at Dahu as an alternative for screencasting. http://dahuapp.github.io/
+* Problem to Solve: Video can be hard to search, bulky and time consuming. I hesitate to say you can't work with video in Emacs but...
+* Dahua uses HTML, CSS, JavaScript animates using still images and tooltips instead of voice .... The tooltips are edititable in a text editor ....
+* imagine a version control friendly Reproducable Research workflow in you can work with screencapture ...in Emacs!
+* Down sides? 
+** requires Oracle Java 8 and the GUI annotate is not baked yet you you havfe to do that in a text editor 
+** Work in progress: The GUI preview button is not working for me so i had to open the index.html file manually
 
-Make it more of an Emacs week, with a centralised location only for storing links to the contributions, an RSS feed, that kind of thing.
+### Something to tinker with...
+It animated 28 images at 1366x786 for me and the "project" weighs in at 12.2 MB. ....I'm to experiment with leaving it run in a "Time Machine" use case.  Maybe it could be useful for review or troubleshooting as well as sharing?     
+
+
+
+ 
+  
+
